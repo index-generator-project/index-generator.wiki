@@ -1,2 +1,2 @@
-* Default 
-* Default Dark
+* Default  `default`
+* Default Dark  `default-dark`
